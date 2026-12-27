@@ -1,0 +1,13 @@
+{
+  "HiTechCloud.Menu.DisplayName": "HiTechCloud",
+  "HiTechCloud.ToolWindow.Toolbar.DisplayName": "HiTechCloud",
+  "HiTechCloud.OpenToolWindowCommand.DisplayName": "HiTechCloud Explorer",
+  "HiTechCloud.SignInCommand.DisplayName": "Sign In with Personal Access Token...",
+  "HiTechCloud.SignOutCommand.DisplayName": "Sign Out",
+  "HiTechCloud.RefreshCommand.DisplayName": "Refresh",
+  "HiTechCloud.CallApiCommand.DisplayName": "Call User API...",
+  "HiTechCloud.ConnectMcpCommand.DisplayName": "Connect HiTechCloud MCP to Copilot...",
+  "HiTechCloud.OpenPortalCommand.DisplayName": "Open my.hitechcloud.vn",
+  "HiTechCloud.OpenAiHubCommand.DisplayName": "Open HiTechCloud AI Hub",
+  "HiTechCloud.OpenDocsCommand.DisplayName": "MCP Connection Guide"
+}

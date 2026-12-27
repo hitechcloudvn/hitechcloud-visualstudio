@@ -1,0 +1,13 @@
+{
+  "HiTechCloud.Menu.DisplayName": "HiTechCloud",
+  "HiTechCloud.ToolWindow.Toolbar.DisplayName": "HiTechCloud",
+  "HiTechCloud.OpenToolWindowCommand.DisplayName": "Trình quản lý HiTechCloud",
+  "HiTechCloud.SignInCommand.DisplayName": "Đăng nhập bằng token cá nhân...",
+  "HiTechCloud.SignOutCommand.DisplayName": "Đăng xuất",
+  "HiTechCloud.RefreshCommand.DisplayName": "Làm mới",
+  "HiTechCloud.CallApiCommand.DisplayName": "Gọi User API...",
+  "HiTechCloud.ConnectMcpCommand.DisplayName": "Kết nối MCP HiTechCloud với Copilot...",
+  "HiTechCloud.OpenPortalCommand.DisplayName": "Mở my.hitechcloud.vn",
+  "HiTechCloud.OpenAiHubCommand.DisplayName": "Mở HiTechCloud AI Hub",
+  "HiTechCloud.OpenDocsCommand.DisplayName": "Hướng dẫn kết nối MCP"
+}
