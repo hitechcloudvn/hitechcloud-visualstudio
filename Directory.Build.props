@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Version>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)VERSION').Trim())</Version>
+    <Authors>HiTechCloud Developers</Authors>
+    <Company>HiTechCloud</Company>
+    <Copyright>Copyright (c) 2026 HiTechCloud</Copyright>
+    <RepositoryUrl>https://github.com/hitechcloudvn/hitechcloud-visualstudio</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <AnalysisLevel>latest</AnalysisLevel>
+  </PropertyGroup>
+</Project>

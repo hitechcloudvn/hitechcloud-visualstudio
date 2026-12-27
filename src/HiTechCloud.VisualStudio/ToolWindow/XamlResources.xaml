@@ -1,0 +1,16 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+  <system:String x:Key="signInText">Sign in with a personal access token</system:String>
+  <system:String x:Key="signOutText">Sign out</system:String>
+  <system:String x:Key="refreshText">Refresh</system:String>
+  <system:String x:Key="connectMcpText">Connect MCP to Copilot</system:String>
+  <system:String x:Key="openPortalText">Open my.hitechcloud.vn</system:String>
+  <system:String x:Key="openText">Open</system:String>
+  <system:String x:Key="recordsText">Records</system:String>
+  <system:String x:Key="servicesTab">Services</system:String>
+  <system:String x:Key="domainsTab">Domains</system:String>
+  <system:String x:Key="dnsTab">DNS</system:String>
+  <system:String x:Key="invoicesTab">Invoices</system:String>
+  <system:String x:Key="ticketsTab">Tickets</system:String>
+</ResourceDictionary>

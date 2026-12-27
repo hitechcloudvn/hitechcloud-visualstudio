@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+*.vsix
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
