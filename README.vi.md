@@ -1,13 +1,20 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud cho Visual Studio: Tài khoản HiTechCloud và cấu hình MCP cho Copilot ngay trong Visual Studio"></p>
 
 # HiTechCloud cho Visual Studio
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[English](README.md) · **Tiếng Việt**
 
-Tiện ích chính thức của [HiTechCloud](https://hitechcloud.vn) cho **Visual Studio 2022 (17.14 trở lên)** và
-**Visual Studio 2026** trên Windows, tương ứng với
-[hitechcloud-vscode](https://github.com/hitechcloudvn/hitechcloud-vscode):
+Tiện ích [HiTechCloud](https://hitechcloud.vn) chính thức cho **Visual Studio 2022 (17.14 trở lên)** và **Visual Studio 2026** trên Windows. Một cửa sổ công cụ liệt kê dịch vụ, tên miền, DNS, hoá đơn, ticket, và một lệnh thêm MCP khách hàng vào `.mcp.json` cho GitHub Copilot. Tiện ích chạy ngoài tiến trình của IDE.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-visualstudio-vi.pptx), [PDF](docs/presentation/hitechcloud-visualstudio-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Tiện ích thêm những gì: Cửa sổ quản lý; Đăng nhập mã hoá; Gọi User API; MCP cho Copilot; Hai ngôn ngữ; Chỉ nhận đường dẫn"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Chạy lệnh → Chọn tệp → Xác thực → Chế độ Agent"></p>
+
+## Tính năng
 
 | Tính năng | Ở đâu |
 |---|---|
@@ -97,6 +104,9 @@ qua [AI Gateway](https://developers.hitechcloud.vn/ai-hub) tương thích OpenAI
 
 ## Build từ mã nguồn
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 | Phần | Đường dẫn | Build |
 |---|---|---|
 | Thư viện lõi (client User API, thử lại, đăng nhập 2FA, gộp cấu hình MCP, phân tích lệnh gọi API), không phụ thuộc Visual Studio | `src/HiTechCloud.Core` (net8.0) | `dotnet test tests/HiTechCloud.Core.Tests` (Windows, Linux, macOS) |
@@ -115,3 +125,7 @@ zip mã nguồn và `SHA256SUMS.txt`. Chỉ đăng Visual Studio Marketplace khi
 ## Giấy phép
 
 [MIT](LICENSE)
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)

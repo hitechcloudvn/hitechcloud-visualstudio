@@ -1,13 +1,20 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud for Visual Studio: Your HiTechCloud account and the Copilot MCP setup inside Visual Studio"></p>
 
 # HiTechCloud for Visual Studio
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**English** · [Tiếng Việt](README.vi.md)
 
-Official [HiTechCloud](https://hitechcloud.vn) extension for **Visual Studio 2022 (17.14 or later)** and
-**Visual Studio 2026** on Windows. It is the Visual Studio counterpart of
-[hitechcloud-vscode](https://github.com/hitechcloudvn/hitechcloud-vscode):
+The official [HiTechCloud](https://hitechcloud.vn) extension for **Visual Studio 2022 (17.14 or later)** and **Visual Studio 2026** on Windows. A tool window lists services, domains, DNS, invoices and tickets, and one command adds the customer MCP server to `.mcp.json` for GitHub Copilot. The extension runs outside the IDE process.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-visualstudio-en.pptx), [PDF](docs/presentation/hitechcloud-visualstudio-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the extension adds: Explorer window; Encrypted sign-in; Call User API; Copilot MCP; Two languages; Paths only"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Run the command → Choose the file → Authenticate → Agent mode"></p>
+
+## Features
 
 | Feature | Where |
 |---|---|
@@ -100,6 +107,9 @@ HiTechCloud models for code are available through the OpenAI-compatible
 
 ## Build from source
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-visualstudio/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 | Part | Path | Build |
 |---|---|---|
 | Core library (User API client, retries, 2FA login, MCP config merge, API call parser), no Visual Studio dependency | `src/HiTechCloud.Core` (net8.0) | `dotnet test tests/HiTechCloud.Core.Tests` (Windows, Linux, macOS) |
@@ -120,3 +130,7 @@ Marketplace runs only when the repository secret `VS_MARKETPLACE_PAT` is set.
 ## License
 
 [MIT](LICENSE)
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
